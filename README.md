@@ -4,7 +4,7 @@
 
 Slide the closed MacBook into the dock from the front and **the USB-C cable plugs in automatically**. The dock screws to the left side of a drawer cabinet, with the hinge up and the MagSafe side toward the back.
 
-[**Rotate the dock in 3D**](https://rs.github.io/macbook-cabinet-dock/) · [Print files](#choose-one-complete-project) · [Gallery](GALLERY.md) · [OpenSCAD](source/dock.scad) · [STLs](stl/)
+[**Watch the demo**](#slide-in-demo) · [Rotate in 3D](https://rs.github.io/macbook-cabinet-dock/) · [Print files](#choose-one-complete-project) · [Assembly guide (PDF)](docs/MacBook-Cabinet-Dock-Assembly.pdf) · [Gallery](GALLERY.md) · [OpenSCAD](source/dock.scad) · [STLs](stl/)
 
 ![Cabinet-mounted MacBook Pro with blue arrows pointing into both sides and red arrows rising from the hinge](renders/installed.png)
 
@@ -20,6 +20,14 @@ Pick the **free USB-C port** on the MagSafe side. A Nano YubiKey can stay in the
 | Upper · closer to hinge | [Hingeward.3mf](https://github.com/rs/macbook-cabinet-dock/raw/refs/heads/main/bambu/Complete-dock-hingeward.3mf) | 196.3 g · 9 h 33 min |
 
 [Compare the two port positions](GALLERY.md#usb-c-alignment) · [Check the cable](#cable-and-hardware) · [Assembly](#assembly)
+
+## Slide-in demo
+
+The animation shows the Frontward dock. Watch the hinge slide under the padded retainer as the USB-C plug lines up with the lower port. The Nano YubiKey stays in the upper port.
+
+https://github.com/user-attachments/assets/fe59f428-df69-4e08-96e5-ddfcd0f2ef06
+
+[Open the video file (MP4, 10 seconds)](docs/MacBook-Dock-Slide-In.mp4)
 
 ## Print on the H3C
 
@@ -53,6 +61,8 @@ The clamp fits the modeled housing of the **[iVANKY Thunderbolt 5 USB-C cable](h
 - 0.20 mm UHMW tape, including a 12 mm wide strip about 254 mm long for the track
 
 ## Assembly
+
+[**Illustrated assembly guide (PDF, 2 pages)**](docs/MacBook-Cabinet-Dock-Assembly.pdf) · Covers the track and retainer, cabinet mounting, cable clamp and first fit.
 
 Two padded seats carry the weight. The diagonal guides limit tilt, and a ramp guides the hinge under the top retainer before the plug reaches the port. The 24 mm gap behind the laptop leaves room for your fingers when pulling it out.
 
