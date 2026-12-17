@@ -2,9 +2,13 @@
 
 **Designed for the Bambu Lab H3C** · 16-inch MacBook Pro · White PETG HF and black TPU 75A
 
-The dock screws to the left side of a drawer cabinet. Slide the closed MacBook in from the front with the hinge up and the MagSafe side toward the back. Two padded seats carry the weight, two guides limit tilt, and a ramp guides the hinge under the top retainer. A 24 mm gap behind the laptop leaves room to pull it out.
+Slide the closed MacBook into the dock from the front and **the USB-C cable plugs in automatically**. The dock screws to the left side of a drawer cabinet, with the hinge up and the MagSafe side toward the back.
 
-[**Rotate the dock in 3D**](https://rs.github.io/macbook-cabinet-dock/) · [Gallery](GALLERY.md) · [OpenSCAD](source/dock.scad) · [STLs](stl/)
+[**Rotate the dock in 3D**](https://rs.github.io/macbook-cabinet-dock/) · [Print files](#choose-one-complete-project) · [Gallery](GALLERY.md) · [OpenSCAD](source/dock.scad) · [STLs](stl/)
+
+![Cabinet-mounted MacBook Pro with blue arrows pointing into both sides and red arrows rising from the hinge](renders/installed.png)
+
+*The blue arrows show cool air entering the unobstructed side intakes. With the hinge at the top, warm air exits upward (red).*
 
 ## Choose one complete project
 
@@ -16,8 +20,6 @@ Pick the **free USB-C port** on the MagSafe side. A Nano YubiKey can stay in the
 | Upper · closer to hinge | [Hingeward.3mf](https://github.com/rs/macbook-cabinet-dock/raw/refs/heads/main/bambu/Complete-dock-hingeward.3mf) | 196.3 g · 9 h 33 min |
 
 [Compare the two port positions](GALLERY.md#usb-c-alignment) · [Check the cable](#cable-and-hardware) · [Assembly](#assembly)
-
-![Closed MacBook Pro in a white dock on the left side of an oak drawer cabinet](renders/installed.png)
 
 ## Print on the H3C
 
@@ -51,6 +53,8 @@ The clamp fits the modeled housing of the **[iVANKY Thunderbolt 5 USB-C cable](h
 - 0.20 mm UHMW tape, including a 12 mm wide strip about 254 mm long for the track
 
 ## Assembly
+
+Two padded seats carry the weight. The diagonal guides limit tilt, and a ramp guides the hinge under the top retainer before the plug reaches the port. The 24 mm gap behind the laptop leaves room for your fingers when pulling it out.
 
 | Assembled dock | Four printed parts |
 | --- | --- |

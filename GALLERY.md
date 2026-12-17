@@ -24,13 +24,15 @@ The inner and outer guides form one printed frame. The bottom track, hinge retai
 
 ## On the cabinet
 
-The front of the cabinet is on the right. The Mac slides toward the cable on the left.
+The front of the cabinet is on the right. Slide the Mac to the left and the fixed USB-C plug connects automatically as the Mac seats.
 
 | Ready for insertion | Partway along the guides |
 | --- | --- |
 | [![Empty dock mounted to the left cabinet panel](renders/empty.png)](renders/empty.png) | [![Laptop 88 mm out from the seated position](renders/sliding.png)](renders/sliding.png) |
 
-[![Closed laptop fully docked on the left side of the cabinet](renders/installed.png)](renders/installed.png)
+[![Docked MacBook with blue intake arrows on both sides and red exhaust arrows above the hinge](renders/installed.png)](renders/installed.png)
+
+*The arrows illustrate cool air entering the open side intakes (blue) and warm air exiting upward at the hinge (red).*
 
 | Side view | 24 mm finger clearance |
 | --- | --- |
