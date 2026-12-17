@@ -27,7 +27,7 @@ The animation shows the Frontward dock. Watch the hinge slide under the padded r
 
 https://github.com/user-attachments/assets/fe59f428-df69-4e08-96e5-ddfcd0f2ef06
 
-[Open the video file (MP4, 10 seconds)](docs/MacBook-Dock-Slide-In.mp4)
+[Open the video file (MP4, 10 seconds)](docs/MacBook-Dock-Slide-In.mp4) · [Editable Blender project](source/blender/dock.blend) · [Regenerate the renders and video](source/blender/)
 
 ## Print on the H3C
 
